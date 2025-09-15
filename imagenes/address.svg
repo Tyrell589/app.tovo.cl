@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="22" viewBox="0 0 16 22">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Mask" d="M2.964,16.714C1.164,13.541,0,10.185,0,8.162A8.092,8.092,0,0,1,8,0a8.092,8.092,0,0,1,8,8.162c0,2.023-1.164,5.379-2.964,8.552C11.587,19.269,9.5,22,8,22S4.414,19.269,2.964,16.714ZM2,8.162c0,1.621,1.03,4.533,2.623,7.419C5.973,18.029,7.575,20,8,20s2.026-1.971,3.378-4.419C12.971,12.7,14,9.783,14,8.162A6.09,6.09,0,0,0,8,2,6.09,6.09,0,0,0,2,8.162ZM4,8a4,4,0,1,1,4,4A4,4,0,0,1,4,8Z" transform="translate(7 4)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Marker" data-name="Icon/Marker" transform="translate(-7 -4)" clip-path="url(#clip-path)">
+    <g id="Color">
+      <path id="Icon_Fill_Bright" data-name="Icon/🖌 Fill/Bright" d="M0,0H30V30H0Z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

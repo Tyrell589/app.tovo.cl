@@ -1,0 +1,705 @@
+/* General */
+/* Header */
+/*! normalize.css v3.0.1 | MIT License | git.io/normalize */
+/**
+ * 1. Set default font family to sans-serif.
+ * 2. Prevent iOS text size adjust after orientation change, without disabling
+ *    user zoom.
+ */
+html {
+  font-family: sans-serif;
+  /* 1 */
+  -ms-text-size-adjust: 100%;
+  /* 2 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */ }
+
+/**
+ * Remove default margin.
+ */
+body {
+  margin: 0; }
+
+/* HTML5 display definitions
+   ========================================================================== */
+/**
+ * Correct `block` display not defined for any HTML5 element in IE 8/9.
+ * Correct `block` display not defined for `details` or `summary` in IE 10/11 and Firefox.
+ * Correct `block` display not defined for `main` in IE 11.
+ */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+nav,
+section,
+summary {
+  display: block; }
+
+/**
+ * 1. Correct `inline-block` display not defined in IE 8/9.
+ * 2. Normalize vertical alignment of `progress` in Chrome, Firefox, and Opera.
+ */
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+  /* 1 */
+  vertical-align: baseline;
+  /* 2 */ }
+
+/**
+ * Prevent modern browsers from displaying `audio` without controls.
+ * Remove excess height in iOS 5 devices.
+ */
+audio:not([controls]) {
+  display: none;
+  height: 0; }
+
+/**
+ * Address `[hidden]` styling not present in IE 8/9/10.
+ * Hide the `template` element in IE 8/9/11, Safari, and Firefox < 22.
+ */
+[hidden],
+template {
+  display: none; }
+
+/* Links
+   ========================================================================== */
+/**
+ * Remove the gray background color from active links in IE 10.
+ */
+a {
+  background: transparent; }
+
+/**
+ * Improve readability when focused and also mouse hovered in all browsers.
+ */
+a:active,
+a:hover {
+  outline: 0; }
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Address styling not present in IE 8/9/10/11, Safari, and Chrome.
+ */
+abbr[title] {
+  border-bottom: 1px dotted; }
+
+/**
+ * Address style set to `bolder` in Firefox 4+, Safari, and Chrome.
+ */
+b,
+strong {
+  font-weight: bold; }
+
+/**
+ * Address styling not present in Safari and Chrome.
+ */
+dfn {
+  font-style: italic; }
+
+/**
+ * Address variable `h1` font-size and margin within `section` and `article`
+ * contexts in Firefox 4+, Safari, and Chrome.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0; }
+
+/**
+ * Address styling not present in IE 8/9.
+ */
+mark {
+  background: #ff0;
+  color: #000; }
+
+/**
+ * Address inconsistent and variable font size in all browsers.
+ */
+small {
+  font-size: 80%; }
+
+/**
+ * Prevent `sub` and `sup` affecting `line-height` in all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline; }
+
+sup {
+  top: -0.5em; }
+
+sub {
+  bottom: -0.25em; }
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove border when inside `a` element in IE 8/9/10.
+ */
+img {
+  border: 0; }
+
+/**
+ * Correct overflow not hidden in IE 9/10/11.
+ */
+svg:not(:root) {
+  overflow: hidden; }
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * Address margin not present in IE 8/9 and Safari.
+ */
+figure {
+  margin: 1em 40px; }
+
+/**
+ * Address differences between Firefox and other browsers.
+ */
+hr {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  height: 0; }
+
+/**
+ * Contain overflow in all browsers.
+ */
+pre {
+  overflow: auto; }
+
+/**
+ * Address odd `em`-unit font size rendering in all browsers.
+ */
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em; }
+
+/* Forms
+   ========================================================================== */
+/**
+ * Known limitation: by default, Chrome and Safari on OS X allow very limited
+ * styling of `select`, unless a `border` property is set.
+ */
+/**
+ * 1. Correct color not being inherited.
+ *    Known issue: affects color of disabled elements.
+ * 2. Correct font properties not being inherited.
+ * 3. Address margins set differently in Firefox 4+, Safari, and Chrome.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  color: inherit;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+  margin: 0;
+  /* 3 */ }
+
+/**
+ * Address `overflow` set to `hidden` in IE 8/9/10/11.
+ */
+button {
+  overflow: visible; }
+
+/**
+ * Address inconsistent `text-transform` inheritance for `button` and `select`.
+ * All other form control elements do not inherit `text-transform` values.
+ * Correct `button` style inheritance in Firefox, IE 8/9/10/11, and Opera.
+ * Correct `select` style inheritance in Firefox.
+ */
+button,
+select {
+  text-transform: none; }
+
+/**
+ * 1. Avoid the WebKit bug in Android 4.0.* where (2) destroys native `audio`
+ *    and `video` controls.
+ * 2. Correct inability to style clickable `input` types in iOS.
+ * 3. Improve usability and consistency of cursor style between image-type
+ *    `input` and others.
+ */
+button,
+html input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  -webkit-appearance: button;
+  /* 2 */
+  cursor: pointer;
+  /* 3 */ }
+
+/**
+ * Re-set default cursor for disabled elements.
+ */
+button[disabled],
+html input[disabled] {
+  cursor: default; }
+
+/**
+ * Remove inner padding and border in Firefox 4+.
+ */
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+  border: 0;
+  padding: 0; }
+
+/**
+ * Address Firefox 4+ setting `line-height` on `input` using `!important` in
+ * the UA stylesheet.
+ */
+input {
+  line-height: normal; }
+
+/**
+ * It's recommended that you don't attempt to style these elements.
+ * Firefox's implementation doesn't respect box-sizing, padding, or width.
+ *
+ * 1. Address box sizing set to `content-box` in IE 8/9/10.
+ * 2. Remove excess padding in IE 8/9/10.
+ */
+input[type="checkbox"],
+input[type="radio"] {
+  box-sizing: border-box;
+  /* 1 */
+  padding: 0;
+  /* 2 */ }
+
+/**
+ * Fix the cursor style for Chrome's increment/decrement buttons. For certain
+ * `font-size` values of the `input`, it causes the cursor style of the
+ * decrement button to change from `default` to `text`.
+ */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  height: auto; }
+
+/**
+ * 1. Address `appearance` set to `searchfield` in Safari and Chrome.
+ * 2. Address `box-sizing` set to `border-box` in Safari and Chrome
+ *    (include `-moz` to future-proof).
+ */
+input[type="search"] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  -moz-box-sizing: content-box;
+  -webkit-box-sizing: content-box;
+  /* 2 */
+  box-sizing: content-box; }
+
+/**
+ * Remove inner padding and search cancel button in Safari and Chrome on OS X.
+ * Safari (but not Chrome) clips the cancel button when the search input has
+ * padding (and `textfield` appearance).
+ */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none; }
+
+/**
+ * Define consistent border, margin, and padding.
+ */
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em; }
+
+/**
+ * 1. Correct `color` not being inherited in IE 8/9/10/11.
+ * 2. Remove padding so people aren't caught out if they zero out fieldsets.
+ */
+legend {
+  border: 0;
+  /* 1 */
+  padding: 0;
+  /* 2 */ }
+
+/**
+ * Remove default vertical scrollbar in IE 8/9/10/11.
+ */
+textarea {
+  overflow: auto; }
+
+/**
+ * Don't inherit the `font-weight` (applied by a rule above).
+ * NOTE: the default cannot safely be changed in Chrome and Safari on OS X.
+ */
+optgroup {
+  font-weight: bold; }
+
+/* Tables
+   ========================================================================== */
+/**
+ * Remove most spacing between table cells.
+ */
+table {
+  border-collapse: collapse;
+  border-spacing: 0; }
+
+td,
+th {
+  padding: 0; }
+
+html {
+  height: 100%;
+  font-size: 12px; }
+
+body {
+  height: 100%;
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+  cursor: default; }
+
+a {
+  color: #333;
+  text-decoration: none;
+  outline: none;
+  cursor: pointer; }
+
+div,
+input,
+select,
+textarea {
+  outline: none; }
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none; }
+
+::-moz-focus-inner {
+  border: 0;
+  outline: none; }
+
+/* HEADER */
+header {
+  display: -webkit-flex;
+  display: flex;
+  position: fixed;
+  width: 100%;
+  height: 4rem;
+  background-color: #f2f2f2;
+  background-image: linear-gradient(#f6f6f6, #ededed);
+  border-bottom: 0.25rem solid #f83;
+  line-height: 4rem;
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1);
+  z-index: 5; }
+  header .brand {
+    position: relative;
+    width: 10rem;
+    height: 4rem;
+    float: left;
+    background: url(../img/e-sicopa-logo.png) no-repeat center #f7f7f7;
+    background-size: auto 3rem;
+    z-index: 98;
+    transition: width 0.2s;
+    image-rendering: -moz-crisp-edges; }
+    header .brand:hover, header .brand:focus {
+      background-color: #fff; }
+  header h1 {
+    -webkit-flex: 1;
+    flex: 1;
+    color: #555;
+    margin: 0 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden; }
+  header .login a {
+    display: inline-block;
+    position: relative;
+    height: 3rem;
+    background: #f6f6f6;
+    border: 0.1em solid #ddd;
+    padding: 0 1.2rem;
+    margin: 0.3rem 0.5rem;
+    font-size: 1.2rem;
+    line-height: 3rem;
+    vertical-align: middle;
+    border-radius: 3px;
+    outline: none;
+    transition: 0.1s; }
+    header .login a:hover, header .login a:focus {
+      color: #f83;
+      background: #fafafa;
+      text-shadow: 0 0 5px #fec; }
+
+/* HOME */
+.home {
+  padding: 0 0 60px;
+  font-family: "Segoe UI", Arial, sans-serif; }
+  .home .intro {
+    background: #FF9347;
+    padding: 10rem 2rem 7rem;
+    margin: 0 0 40px;
+    text-align: center; }
+    .home .intro h2 {
+      color: #fff;
+      font-weight: normal;
+      font-size: 3.5rem;
+      margin: 0 auto 1rem; }
+    .home .intro p {
+      color: #fff;
+      font-weight: normal;
+      font-style: italic;
+      font-size: 1.5rem;
+      line-height: 2rem;
+      margin: 0 auto;
+      max-width: 52rem; }
+  .home .item {
+    display: block;
+    background: #fff;
+    border: 2px solid #E6E6E6;
+    padding: 30px 36px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    transition: 0.1s; }
+    .home .item h3 {
+      font-size: 1.9rem;
+      font-weight: 400;
+      color: #999;
+      margin: 0 0 1rem; }
+    .home .item p {
+      color: #444;
+      font-size: 1.25rem;
+      line-height: 2rem;
+      margin: 0; }
+    .home .item.main {
+      padding: 45px; }
+      .home .item.main img {
+        float: left; }
+      .home .item.main h3 {
+        color: #f83;
+        margin-left: 140px; }
+      .home .item.main p {
+        margin-left: 140px; }
+    .home .item:hover {
+      border-color: #ccc;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); }
+  .home .items-group {
+    display: -webkit-flex;
+    display: flex;
+    padding: 0 30px;
+    margin: 0 auto 20px;
+    max-width: 980px; }
+    .home .items-group .item {
+      -webkit-flex: 1 1 0;
+      flex: 1 1 0;
+      margin: 0 10px;
+      min-width: 0; }
+
+/* PAGES */
+.page {
+  background: #fff;
+  padding-top: 4rem;
+  min-height: calc(100vh - 4rem);
+  display: -webkit-flex;
+  display: flex; }
+
+nav {
+  -webkit-flex: 0 0 auto;
+  flex: 0 0 auto;
+  background: #444;
+  padding: 1vw 32px 0 0;
+  min-width: 15vw; }
+  nav h2 {
+    color: #f83;
+    margin: 2rem 0 22px 28px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    white-space: nowrap; }
+  nav ul {
+    display: block;
+    padding: 0;
+    margin: 0; }
+    nav ul li {
+      position: relative;
+      display: block;
+      padding: 0;
+      margin: 0; }
+      nav ul li a {
+        display: block;
+        color: #fff;
+        padding: 8px 0 8px 28px;
+        font-size: 1.25rem;
+        line-height: 1.5rem;
+        text-decoration: none; }
+        nav ul li a:hover {
+          background: #3d3d3d; }
+      nav ul li ul {
+        border-left: 2px solid #555;
+        margin: 0 0 1rem 30px; }
+        nav ul li ul li a {
+          color: #bbb;
+          font-size: 1.15rem;
+          padding: 6px 0 6px 16px; }
+          nav ul li ul li a:hover {
+            background: transparent;
+            color: #eee; }
+      nav ul li.active:after {
+        display: block;
+        content: "";
+        border-style: solid;
+        border-color: transparent #f83;
+        border-width: 0.75rem 0 0.75rem 0.75rem;
+        position: absolute;
+        left: 0;
+        top: 7px; }
+
+/* Article */
+article {
+  -webkit-flex: 1 1 auto;
+  flex: 1 1 auto;
+  display: -webkit-flex;
+  display: flex;
+  min-width: 0;
+  color: #444;
+  padding: 4vw 0 8vw 6vw;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.2; }
+  article main {
+    -webkit-flex: 1 1 auto;
+    flex: 1 1 auto;
+    max-width: 50rem;
+    padding-top: 1rem;
+    margin-right: 4vw; }
+    article main h1 {
+      margin: 0 0 3rem;
+      font-size: 3.5rem;
+      font-weight: 300; }
+    article main h2 {
+      margin: 6rem 0 2rem;
+      font-size: 2.5rem;
+      font-weight: 400; }
+    article main h3 {
+      margin: 3rem 0 1rem;
+      font-size: 1.75rem;
+      font-weight: 400; }
+    article main h4 {
+      margin: 4rem 0 1rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase; }
+    article main hr {
+      border-color: #ddd;
+      border-style: solid;
+      border-width: 1px 0 0;
+      margin: 6rem 0; }
+    article main p,
+    article main ul,
+    article main ol {
+      margin: 0 0 1.5rem;
+      line-height: 1.5;
+      text-align: justify; }
+      article main p li,
+      article main ul li,
+      article main ol li {
+        margin: 0 0 0.2rem; }
+    article main blockquote {
+      background: #f3f3f3;
+      border-left: 4px solid #ddd;
+      padding: 1rem 1.5rem;
+      margin: 2rem 0; }
+      article main blockquote p:last-child {
+        margin-bottom: 0; }
+
+/* Figs Aside */
+aside {
+  -webkit-flex: 0 1 22rem;
+  flex: 0 1 22rem;
+  min-width: 0;
+  padding-top: 1rem;
+  margin-right: 2vw; }
+  aside figure {
+    margin: 0 0 3rem; }
+    aside figure img {
+      display: block;
+      border: 1px solid #ddd;
+      box-sizing: border-box;
+      width: 100%; }
+    aside figure figcaption {
+      color: #666;
+      margin: 0.5rem 0 0;
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.4; }
+
+/* HD (1280+)
+ * Standard Stlyes, don't need media-query
+ */
+/* Full HD (1920+)
+ */
+@media screen and (min-width: 1900px) {
+  html {
+    font-size: 13px; } }
+/* Desktop / Tablet Landscape (1024+)
+ */
+/* Tablet Portrait / Mobile Landscape (768+)
+ */
+@media screen and (max-width: 1010px) {
+  html {
+    font-size: 11px; } }
+/* Mobile Portrait (480+)
+ */
+@media screen and (max-width: 750px) {
+  /* Home */
+  .home .items-group {
+    -webkit-flex-flow: column-reverse;
+    flex-flow: column-reverse;
+    margin-bottom: 0; }
+    .home .items-group .item {
+      margin: 10px 0; }
+
+  /* Articles */
+  .page {
+    -webkit-flex-flow: column-reverse;
+    flex-flow: column-reverse; }
+
+  nav ul {
+    clear: both;
+    float: left; }
+    nav ul li {
+      overflow: hidden; }
+      nav ul li a {
+        padding-right: 28px; } }
+/* Mobile Portrait Thin (480-)
+ */
+@media screen and (max-width: 480px) {
+  /* Home */
+  .home .item h3 {
+    text-align: center; }
+  .home .item p {
+    text-align: center; }
+  .home .item.main img {
+    display: block;
+    float: none;
+    margin: 0 auto; }
+  .home .item.main h3 {
+    margin-left: 0;
+    margin-top: 1rem; }
+  .home .item.main p {
+    margin-left: 0; } }

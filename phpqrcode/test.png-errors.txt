@@ -1,0 +1,1 @@
+2025-09-14 22:45:35: GD extension is not installed. Please install php-gd extension.2025-09-14 23:00:17: GD extension is not installed. Please install php-gd extension.2025-09-14 23:00:33: GD extension is not installed. Please install php-gd extension.

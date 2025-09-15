@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="44" height="44" viewBox="0 0 44 44">
+  <defs>
+    <filter id="Rectangle_65" x="-9" y="-6" width="62" height="62" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Oval" x="-4" y="20.607" width="28.432" height="28.432" filterUnits="userSpaceOnUse">
+      <feOffset dy="4" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="4" result="blur-2"/>
+      <feFlood flood-color="#2c2738" flood-opacity="0.039"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Oval-2" x="-4" y="12.303" width="28.432" height="28.432" filterUnits="userSpaceOnUse">
+      <feOffset dy="4" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="4" result="blur-3"/>
+      <feFlood flood-color="#2c2738" flood-opacity="0.039"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Oval-3" x="-4" y="4" width="28.432" height="28.432" filterUnits="userSpaceOnUse">
+      <feOffset dy="4" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="4" result="blur-4"/>
+      <feFlood flood-color="#2c2738" flood-opacity="0.039"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-Artboard_15">
+      <rect width="44" height="44"/>
+    </clipPath>
+  </defs>
+  <g id="Artboard_15" data-name="Artboard – 15" clip-path="url(#clip-Artboard_15)">
+    <rect width="44" height="44" fill="#fff"/>
+    <g id="Group_1973" data-name="Group 1973" transform="translate(17748 -24007)">
+      <g id="Group_1980" data-name="Group 1980">
+        <g transform="matrix(1, 0, 0, 1, -17748, 24007)" filter="url(#Rectangle_65)">
+          <rect id="Rectangle_65-2" data-name="Rectangle 65" width="44" height="44" rx="4" fill="#fff"/>
+        </g>
+        <g id="Group_1969" data-name="Group 1969" transform="translate(-17740.496 24018.211)">
+          <g id="Controls_Radio_Disabled_Normal" data-name="Controls/Radio/Disabled/Normal" transform="translate(0.496 17.396)">
+            <g id="Controls_Radio_Disabled_Normal-2" data-name="Controls/Radio/Disabled/Normal" transform="translate(0 0)">
+              <g transform="matrix(1, 0, 0, 1, -8, -28.61)" filter="url(#Oval)">
+                <path id="Oval-4" data-name="Oval" d="M2.216,0A2.216,2.216,0,1,1,0,2.216,2.216,2.216,0,0,1,2.216,0Z" transform="translate(8 28.61)" fill="#37394f"/>
+              </g>
+            </g>
+          </g>
+          <g id="Controls_Radio_Disabled_Normal-3" data-name="Controls/Radio/Disabled/Normal" transform="translate(0.496 9.093)">
+            <g id="Controls_Radio_Disabled_Normal-4" data-name="Controls/Radio/Disabled/Normal" transform="translate(0 0)">
+              <g transform="matrix(1, 0, 0, 1, -8, -20.3)" filter="url(#Oval-2)">
+                <path id="Oval-5" data-name="Oval" d="M2.216,0A2.216,2.216,0,1,1,0,2.216,2.216,2.216,0,0,1,2.216,0Z" transform="translate(8 20.3)" fill="#37394f"/>
+              </g>
+            </g>
+          </g>
+          <g id="Controls_Radio_Disabled_Normal-5" data-name="Controls/Radio/Disabled/Normal" transform="translate(0.496 0.789)">
+            <g id="Controls_Radio_Disabled_Normal-6" data-name="Controls/Radio/Disabled/Normal" transform="translate(0 0)">
+              <g transform="matrix(1, 0, 0, 1, -8, -12)" filter="url(#Oval-3)">
+                <path id="Oval-6" data-name="Oval" d="M2.216,0A2.216,2.216,0,1,1,0,2.216,2.216,2.216,0,0,1,2.216,0Z" transform="translate(8 12)" fill="#37394f"/>
+              </g>
+            </g>
+          </g>
+          <line id="Line_107" data-name="Line 107" x2="19.955" transform="translate(7.744 2.999)" fill="none" stroke="#37394f" stroke-linecap="round" stroke-width="3"/>
+          <line id="Line_108" data-name="Line 108" x2="19.955" transform="translate(7.744 11.44)" fill="none" stroke="#37394f" stroke-linecap="round" stroke-width="3"/>
+          <line id="Line_109" data-name="Line 109" x2="19.955" transform="translate(7.744 19.899)" fill="none" stroke="#37394f" stroke-linecap="round" stroke-width="3"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

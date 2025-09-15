@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="18" viewBox="0 0 22 18">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Mask" d="M2,18a2,2,0,0,1-2-2V2A2,2,0,0,1,2,0H20a2,2,0,0,1,2,2V16a2,2,0,0,1-2,2Zm0-2H20V3.384L11.545,11.2a1,1,0,0,1-1.182-.005L2,3.31Zm8.963-6.846L18.579,2H3.491Z" transform="translate(4 6)"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_Mail" data-name="Icon/Mail" transform="translate(-4 -6)" clip-path="url(#clip-path)">
+    <g id="Color">
+      <path id="Icon_Fill_Bright" data-name="Icon/🖌 Fill/Bright" d="M0,0H30V30H0Z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

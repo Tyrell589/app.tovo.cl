@@ -1,0 +1,1 @@
+No borrar la carpeta. Aqui se almacena momentaneamente las subidas de los archivos de productos en excel y se borran automaticamente despues de subir.

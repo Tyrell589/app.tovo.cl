@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_datosstock" value="name:beb_codigo;datatype:int,name:beb_nombre;datatype:string,name:beb_descripcion;datatype:string,name:beb_imagen;datatype:string,name:cbe_codigo;datatype:int,name:beb_fechavencimiento;datatype:date,name:beb_stockminimo;datatype:int,name:beb_stocktotal;datatype:int,name:beb_precio;datatype:real,name:beb_estado;datatype:int,name:flg_del;datatype:int" />
+	<infoitem key="UD_datosstocknoti" value="name:beb_codigo;datatype:int,name:beb_nombre;datatype:string,name:beb_descripcion;datatype:string,name:beb_imagen;datatype:string,name:cbe_codigo;datatype:int,name:beb_fechavencimiento;datatype:date,name:beb_stockminimo;datatype:int,name:beb_stocktotal;datatype:int,name:beb_precio;datatype:real,name:beb_estado;datatype:int,name:flg_del;datatype:int" />
+</info>
